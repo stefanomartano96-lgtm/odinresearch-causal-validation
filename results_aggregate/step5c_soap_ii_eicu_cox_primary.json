@@ -1,0 +1,31 @@
+{
+  "analysis": "step5c_soap_ii_eicu_cox_primary",
+  "verdict": "INCONCLUSIVE",
+  "hazard_ratio": 0.7487592358496918,
+  "hr_ic95_lower": 0.5999326443865254,
+  "hr_ic95_upper": 0.9345055624427805,
+  "log_hr": -0.2893377946039235,
+  "log_hr_se": 0.11306334954081364,
+  "naive_hazard_ratio": 0.6989931120944229,
+  "n_subjects": 4185,
+  "n_rows": 51088,
+  "n_events": 1279,
+  "n_treated_ever": 564,
+  "n_control_ever": 3621,
+  "events_dopa": 123,
+  "events_norepi": 1156,
+  "stabilized_weights_max": 4.942475368524439,
+  "stabilized_weights_p99": 1.2795737755341487,
+  "n_extreme_weights": 0,
+  "n_truncated": 505,
+  "elapsed_seconds": 38.714815616607666,
+  "trial_ic95": [
+    0.98,
+    1.22
+  ],
+  "mimic_v1_hr": 1.38,
+  "mimic_v1_ic95": [
+    1.08,
+    1.762
+  ]
+}

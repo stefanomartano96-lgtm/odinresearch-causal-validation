@@ -1,0 +1,31 @@
+{
+  "analysis": "step5_ardsnet_eicu_cox_primary",
+  "verdict": "FAIL-harmful",
+  "hazard_ratio": 1.1268799446911946,
+  "hr_ic95_lower": 1.0174414722181846,
+  "hr_ic95_upper": 1.2480898846974813,
+  "log_hr": 0.11945270293359968,
+  "log_hr_se": 0.052124216268707765,
+  "naive_hazard_ratio": 1.2271416572979315,
+  "n_subjects": 5853,
+  "n_rows": 195435,
+  "n_events": 1691,
+  "n_treated_ever": 3053,
+  "n_control_ever": 2800,
+  "events_low": 805,
+  "events_high": 886,
+  "stabilized_weights_max": 2793.1343443909473,
+  "stabilized_weights_p99": 1.7140626700365291,
+  "n_extreme_weights": 111,
+  "n_truncated": 1955,
+  "elapsed_seconds": 18.260311603546143,
+  "trial_ic95": [
+    0.62,
+    0.92
+  ],
+  "mimic_v4_hr": 1.233,
+  "mimic_v4_ic95": [
+    1.13,
+    1.344
+  ]
+}

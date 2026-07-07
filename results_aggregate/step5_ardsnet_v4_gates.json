@@ -1,0 +1,110 @@
+{
+  "verdict": "YELLOW",
+  "reasons": [
+    "pf_min LOCF carry = 0.695 > 0.40",
+    "peep_median LOCF carry = 0.653 > 0.40",
+    "fio2_median_pct LOCF carry = 0.616 > 0.40",
+    "lactate_max LOCF carry = 0.786 > 0.40",
+    "creat_max LOCF carry = 0.543 > 0.40",
+    "plt_min LOCF carry = 0.600 > 0.40",
+    "bili_max LOCF carry = 0.666 > 0.40",
+    "ph_mean LOCF carry = 0.683 > 0.40",
+    "paco2_mean LOCF carry = 0.683 > 0.40",
+    "dose availability = 0.343 < 0.50",
+    "Proceed to Cox-MSM with pre-registered sensitivity (LOCF impact, dose subset)."
+  ],
+  "blockers": [],
+  "yellow_flags": [
+    "pf_min LOCF carry = 0.695 > 0.40",
+    "peep_median LOCF carry = 0.653 > 0.40",
+    "fio2_median_pct LOCF carry = 0.616 > 0.40",
+    "lactate_max LOCF carry = 0.786 > 0.40",
+    "creat_max LOCF carry = 0.543 > 0.40",
+    "plt_min LOCF carry = 0.600 > 0.40",
+    "bili_max LOCF carry = 0.666 > 0.40",
+    "ph_mean LOCF carry = 0.683 > 0.40",
+    "paco2_mean LOCF carry = 0.683 > 0.40",
+    "dose availability = 0.343 < 0.50"
+  ],
+  "treatment_timing": {
+    "n_subjects": 8977,
+    "never_low_exposed_fraction": 0.2113,
+    "always_low_exposed_fraction": 0.3626,
+    "first_low_exposure_bin_p10": 0.0,
+    "first_low_exposure_bin_p50": 0.0,
+    "first_low_exposure_bin_p90": 10.0
+  },
+  "dose_availability": {
+    "fraction_bins_with_tv_reading": 0.3429,
+    "mean_readings_per_active_bin": 5.01
+  },
+  "baseline_coverage": {
+    "fraction_subjects_with_bin0_treatment_defined": 0.5788,
+    "fraction_subjects_with_bin0_pf_observed": 0.8384,
+    "fraction_subjects_with_bin0_lactate_observed": 0.8648
+  },
+  "per_variable_missingness": {
+    "pf_min": {
+      "pre_fill_missing_fraction": 0.7718,
+      "post_fill_missing_fraction": 0.077,
+      "locf_carry_fraction": 0.6948
+    },
+    "peep_median": {
+      "pre_fill_missing_fraction": 0.6535,
+      "post_fill_missing_fraction": 0.0,
+      "locf_carry_fraction": 0.6535
+    },
+    "fio2_median_pct": {
+      "pre_fill_missing_fraction": 0.6157,
+      "post_fill_missing_fraction": 0.0,
+      "locf_carry_fraction": 0.6156
+    },
+    "lactate_max": {
+      "pre_fill_missing_fraction": 0.8152,
+      "post_fill_missing_fraction": 0.0295,
+      "locf_carry_fraction": 0.7857
+    },
+    "vasopressor_active": {
+      "pre_fill_missing_fraction": 0.0,
+      "post_fill_missing_fraction": 0.0,
+      "locf_carry_fraction": 0.0
+    },
+    "creat_max": {
+      "pre_fill_missing_fraction": 0.5448,
+      "post_fill_missing_fraction": 0.0017,
+      "locf_carry_fraction": 0.5431
+    },
+    "plt_min": {
+      "pre_fill_missing_fraction": 0.6031,
+      "post_fill_missing_fraction": 0.0027,
+      "locf_carry_fraction": 0.6004
+    },
+    "bili_max": {
+      "pre_fill_missing_fraction": 0.8354,
+      "post_fill_missing_fraction": 0.1695,
+      "locf_carry_fraction": 0.6659
+    },
+    "ph_mean": {
+      "pre_fill_missing_fraction": 0.7561,
+      "post_fill_missing_fraction": 0.0727,
+      "locf_carry_fraction": 0.6833
+    },
+    "paco2_mean": {
+      "pre_fill_missing_fraction": 0.7561,
+      "post_fill_missing_fraction": 0.0728,
+      "locf_carry_fraction": 0.6833
+    },
+    "aki_stage": {
+      "pre_fill_missing_fraction": 0.0,
+      "post_fill_missing_fraction": 0.0,
+      "locf_carry_fraction": 0.0
+    }
+  },
+  "temporal_decay": {
+    "subjects_at_bin_0": 8977,
+    "subjects_at_bin_28": 6737,
+    "subjects_at_bin_55": 6068,
+    "fraction_remaining_at_bin_28": 0.7505,
+    "fraction_remaining_at_bin_55": 0.6759
+  }
+}

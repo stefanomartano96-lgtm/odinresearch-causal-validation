@@ -1,0 +1,13 @@
+benchmark	csv	cate_column	cycles	n_cycles	expected	v1_ate_pp	cat_v1	n_original	n_weighted	n_dropped_weight_missing	pct_dropped	ate_unweighted_pp	ate_weighted_pp	delta_pp	category_weighted	destabilized
+smoking_cessation	nhanes_smoking_v1.csv	cate_pp	EFGH	4	protective	-3.2	strong_pass	7532	7282	250	3.32	-3.202	-3.933	-0.731	preserved	FALSE
+acei_htn	nhanes_acei_v1.csv	cate_pp	EFGH	4	protective	-1.49	strong_pass	7512	7253	259	3.45	-1.493	-1.341	0.151	preserved	FALSE
+aspirin_primary	nhanes_aspirin_primary_v1.csv	cate_pp	EFGH	4	null	0.36	strong_pass_null	6679	6492	187	2.8	0.356	0.356	0	preserved_null	FALSE
+statin_v1_H	nhanes_statin_v1.csv	cate_pp	H	1	protective	-3.51	compatible	1381	1339	42	3.04	-3.511	-4.613	-1.102	preserved	FALSE
+statin_v2_all_cause	nhanes_statin_v2_pooled.csv	cate_all_pp	EFGH	4	protective	-1.32	compatible	5220	5044	176	3.37	-1.318	-1.58	-0.262	preserved	FALSE
+statin_v2_cv_specific	nhanes_statin_v2_pooled.csv	cate_cv_pp	EFGH	4	protective	0.46	compatible	5220	5044	176	3.37	0.455	-0.079	-0.534	preserved	FALSE
+htn_antihypertensive	nhanes_htn_v1.csv	cate_pp	EFGH	4	protective	-3.21	compatible	6865	6624	241	3.51	-3.21	-3.128	0.082	preserved	FALSE
+acei_ckd	nhanes_acei_ckd_v1.csv	cate_pp	EFGH	4	protective	-7.3	overshoot	1298	1298	0	0	-7.299	-7.968	-0.669	preserved	FALSE
+metformin_t2dm	nhanes_metformin_v1.csv	cate_pp	EFGH	4	protective	-8.77	overshoot	2734	2650	84	3.07	-8.774	-8.746	0.029	preserved	FALSE
+statin_ckd	nhanes_statin_ckd_v1.csv	cate_pp	EFGH	4	protective	-4.05	underpowered	880	880	0	0	-4.055	-4.59	-0.536	preserved	FALSE
+bb_post_mi	nhanes_bb_postmi_v1.csv	cate_pp	EFGH	4	failure_expected	0.89	structural_fail	938	903	35	3.73	0.892	0.38	-0.512	preserved_failure	FALSE
+mra_hf	nhanes_mra_hf_v1.csv	cate_pp	EFGH	4	failure_expected	8.79	structural_fail	731	698	33	4.51	8.791	9.384	0.592	preserved_failure	FALSE

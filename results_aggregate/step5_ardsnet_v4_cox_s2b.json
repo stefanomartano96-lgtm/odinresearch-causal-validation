@@ -1,0 +1,32 @@
+{
+  "analysis": "step5_ardsnet_v4_cox_s2b_extreme",
+  "contrast": "A=1 if median_tv_pbw <= 6.5; A=0 if >= 10.0; grey 6.5-10.0 censored",
+  "hazard_ratio": 0.97914650194103,
+  "log_hr": -0.02107400317223906,
+  "log_hr_se": 0.06468546696312368,
+  "hr_ic95_lower": 0.8625560128563462,
+  "hr_ic95_upper": 1.111496364263391,
+  "naive_hazard_ratio": 1.0864540654849717,
+  "n_subjects": 7255,
+  "n_rows": 189619,
+  "n_events": 2285,
+  "n_treated_ever": 6387,
+  "n_control_ever": 868,
+  "stabilized_weights_min": 0.07324501540849034,
+  "stabilized_weights_max": 73.36306951851651,
+  "stabilized_weights_mean": 1.0017142040786655,
+  "stabilized_weights_p99": 1.4574115976914515,
+  "n_extreme_weights": 24,
+  "n_truncated": 1897,
+  "elapsed_seconds": 39.93435096740723,
+  "primary_v4_hr": 1.233,
+  "primary_v4_ic95": [
+    1.13,
+    1.344
+  ],
+  "benchmark_rct_hr": 0.75,
+  "benchmark_rct_ic95": [
+    0.62,
+    0.92
+  ]
+}

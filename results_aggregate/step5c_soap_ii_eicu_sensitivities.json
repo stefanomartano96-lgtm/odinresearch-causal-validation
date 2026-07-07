@@ -1,0 +1,94 @@
+{
+  "analysis": "step5c_soap_ii_eicu_sensitivities",
+  "B1_cardiogenic": {
+    "label": "B-1 cardiogenic",
+    "hazard_ratio": 0.5512985550921643,
+    "hr_ic95_lower": 0.3700235594371039,
+    "hr_ic95_upper": 0.82138039347835,
+    "naive_hazard_ratio": 0.5272369616143135,
+    "n_subjects": 888,
+    "n_rows": 11799,
+    "n_events": 296,
+    "n_treated_ever": 183,
+    "n_control_ever": 705,
+    "events_dopa": 38,
+    "events_norepi": 258,
+    "stabilized_weights_max": 2.9250338215408704,
+    "stabilized_weights_p99": 1.400755358330976,
+    "n_extreme_weights": 0,
+    "n_truncated": 113,
+    "elapsed_minutes": 0.07490572929382325,
+    "baseline_covariate_cols": [
+      "x_age",
+      "x_male",
+      "x_sepsis"
+    ]
+  },
+  "B2_non_cardiogenic": {
+    "label": "B-2 non-cardiogenic",
+    "hazard_ratio": 0.8745121808133538,
+    "hr_ic95_lower": 0.6684567700263208,
+    "hr_ic95_upper": 1.1440852852171948,
+    "naive_hazard_ratio": 0.8051114576148948,
+    "n_subjects": 3297,
+    "n_rows": 39289,
+    "n_events": 983,
+    "n_treated_ever": 381,
+    "n_control_ever": 2916,
+    "events_dopa": 85,
+    "events_norepi": 898,
+    "stabilized_weights_max": 4.39840967460507,
+    "stabilized_weights_p99": 1.2373812215830742,
+    "n_extreme_weights": 0,
+    "n_truncated": 391,
+    "elapsed_minutes": 0.11606229941050211,
+    "baseline_covariate_cols": [
+      "x_age",
+      "x_male",
+      "x_sepsis"
+    ]
+  },
+  "C1_hospitalid_lite": {
+    "label": "C1 hospitalid lite",
+    "hazard_ratio": 0.7497681925837889,
+    "hr_ic95_lower": 0.6008745444749897,
+    "hr_ic95_upper": 0.9355569274473736,
+    "naive_hazard_ratio": 0.6989931120944229,
+    "n_subjects": 4185,
+    "n_rows": 51088,
+    "n_events": 1279,
+    "n_treated_ever": 564,
+    "n_control_ever": 3621,
+    "events_dopa": 123,
+    "events_norepi": 1156,
+    "stabilized_weights_max": 4.8541147289587725,
+    "stabilized_weights_p99": 1.2891261661156848,
+    "n_extreme_weights": 0,
+    "n_truncated": 500,
+    "elapsed_minutes": 0.16448880036671956,
+    "baseline_covariate_cols": [
+      "x_age",
+      "x_male",
+      "x_sepsis",
+      "hospitalid",
+      "is_cardiogenic"
+    ]
+  },
+  "context": {
+    "trial_ic95": [
+      0.98,
+      1.22
+    ],
+    "trial_hr_point": 1.1,
+    "mimic_v1_hr": 1.38,
+    "mimic_v1_ic95": [
+      1.08,
+      1.762
+    ],
+    "eicu_v1_hr": 0.749,
+    "eicu_v1_ic95": [
+      0.6,
+      0.935
+    ]
+  }
+}

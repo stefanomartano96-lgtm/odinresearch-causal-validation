@@ -1,0 +1,27 @@
+{
+  "analysis": "step5c_soap_ii_cox_primary",
+  "verdict": "PASS",
+  "hazard_ratio": 1.3795581320942643,
+  "hr_ic95_lower": 1.080283617815868,
+  "hr_ic95_upper": 1.7617416467679956,
+  "log_hr": 0.32176325376143505,
+  "log_hr_se": 0.12476741308119496,
+  "naive_hazard_ratio": 1.2903633629890818,
+  "n_subjects": 10349,
+  "n_rows": 104132,
+  "n_events": 3106,
+  "n_treated_ever": 795,
+  "n_control_ever": 9554,
+  "events_dopa": 206,
+  "events_norepi": 2900,
+  "stabilized_weights_max": 2541552341.6784644,
+  "stabilized_weights_p99": 1.4536024288350822,
+  "n_extreme_weights": 473,
+  "n_truncated": 1042,
+  "elapsed_seconds": 32.261803150177,
+  "trial_ic95": [
+    0.98,
+    1.22
+  ],
+  "trial_hr_point": 1.1
+}

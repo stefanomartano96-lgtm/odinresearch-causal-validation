@@ -1,0 +1,33 @@
+{
+  "analysis": "step5_ardsnet_v4_cox_primary",
+  "hazard_ratio": 1.232593975441819,
+  "log_hr": 0.20912087185096753,
+  "log_hr_se": 0.04413769607588607,
+  "hr_ic95_lower": 1.1304463746064295,
+  "hr_ic95_upper": 1.3439716756351359,
+  "naive_hazard_ratio": 1.2679175554614681,
+  "n_subjects": 8284,
+  "n_rows": 261343,
+  "n_events": 2603,
+  "n_treated_ever": 6387,
+  "n_control_ever": 1897,
+  "stabilized_weights_min": 0.30008066062986893,
+  "stabilized_weights_max": 21.69379907056114,
+  "stabilized_weights_mean": 1.0065721698715457,
+  "stabilized_weights_p99": 1.729309872554697,
+  "n_extreme_weights": 55,
+  "weight_truncation_quantile": 0.99,
+  "n_truncated": 2614,
+  "elapsed_seconds": 65.45034170150757,
+  "benchmark_hr_point": 0.75,
+  "benchmark_hr_band": [
+    0.62,
+    0.92
+  ],
+  "verdict_notes": [
+    "Benchmark (ARDSnet RCT, NEJM 2000): HR ~ 0.75 [0.62, 0.92]",
+    "Cox-MSM Primary on MIMIC v4:  HR = 1.233 [1.130, 1.344]",
+    "IC95 upper >= 1.0 -> direction NOT statistically distinguishable from null.",
+    "Point estimate outside band; direction not protective -> FAIL."
+  ]
+}

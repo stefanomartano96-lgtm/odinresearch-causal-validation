@@ -1,0 +1,31 @@
+{
+  "analysis": "step5d_adrenal_eicu_cox_primary",
+  "verdict": "PASS",
+  "hazard_ratio": 0.937787776618106,
+  "hr_ic95_lower": 0.7359377423921409,
+  "hr_ic95_upper": 1.1950004236985063,
+  "log_hr": -0.06423160651470311,
+  "log_hr_se": 0.12366459101163786,
+  "naive_hazard_ratio": 1.1303192166096327,
+  "n_subjects": 2027,
+  "n_rows": 14743,
+  "n_events": 721,
+  "n_treated_ever": 338,
+  "n_control_ever": 1689,
+  "events_hydro": 94,
+  "events_nohydro": 627,
+  "stabilized_weights_max": 3.606462103470275,
+  "stabilized_weights_p99": 1.2783908032936573,
+  "n_extreme_weights": 0,
+  "n_truncated": 148,
+  "elapsed_seconds": 4.500322341918945,
+  "trial_ic95_combined": [
+    0.78,
+    1.1
+  ],
+  "mimic_v1_hr": 0.672,
+  "mimic_v1_ic95": [
+    0.5,
+    0.91
+  ]
+}
